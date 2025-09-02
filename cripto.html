@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>compra de Criptoativos</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container">
+        <div class="row mt-5">
+            <h1>Formulário de pedido de compra/venda de Criptoativos</h1>
+        </div>
+        <form id="formulario-pedido" class="mt-5">
+            <div class="row mt-5">
+                <h4>Identificação do cliente</h4>
+            </div>
+            <div class="row">
+                <div class="col-3">
+                    <input type="text" class="form-control" id="nome" placeholder="Nome">
+                </div>
+                <div class="col-3">
+                    <input type="text" class="form-control" id="sobrenome" placeholder="Sobrenome">
+                </div>
+                <div class="col-3">
+                    <input type="email" class="form-control" id="email" placeholder="Email">
+                </div>
+            </div>
+            <div class="row mt-4">
+                <h4>Dados da ordem de compra</h4>
+            </div>
+            <div class="row mb-4">
+                <div class="col-3 d-flex">
+                    <input type="text" class="form-control" id="ativo" placeholder="ATIVO">
+                    <button type="button" class="btn btn-primary" id="btn-buscar-ativo">
+                        <i class="bi bi-search"></i>
+                        <span class="d-none spinner-border spinner-border-sm"></span>
+                    </button>
+                </div>
+                <div class="col-4">
+                    <input type="text" class="form-control" id="preco-atual" placeholder="Preço atual">
+                </div>
+                
+                <div class="col-4 ">
+                    <input type="text" class="form-control" id="preco-alvo" placeholder="Preço alvo">
+                </div>
+                <div class="col-4">
+                    <input type="text" class="form-control" id="qtd" placeholder="Quantidade">
+                </div>
+            </div>
+            <button type="submit" class="btn btn-success">Enviar ordem</button>
+        </form>
+
+    </div>
+    <script src="jquery.js"></script>
+    <script src="jquery.mask.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
